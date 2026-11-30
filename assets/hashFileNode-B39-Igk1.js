@@ -1,0 +1,1 @@
+import{g as e,h as t}from"./index-Iv6BLUxD.js";import{n,t as r}from"./sha256-BLkfMEWZ.js";async function i(e,t=`SHA-1`,n=`hex`){let r;switch(t){case`SHA-1`:r=new a.default;break;case`SHA-256`:r=new o.default}return r.update(e).digest(n)}var a,o;t((()=>{a=e(n()),o=e(r())}))();export{i as hashFile};

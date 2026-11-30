@@ -1,0 +1,8 @@
+{
+  "globalHeaders": {
+    "Content-Security-Policy": "frame-ancestors teams.microsoft.com *.teams.microsoft.com teams.cloud.microsoft *.cloud.microsoft *.skype.com *.office.com",
+    "X-Robots-Tag": "noindex, nofollow",
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin"
+  }
+}
